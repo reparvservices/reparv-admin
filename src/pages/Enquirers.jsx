@@ -1,3 +1,4 @@
+import WhatsAppContact from "../components/WhatsAppContact";
 import React from "react";
 import { parse } from "date-fns";
 import { useState, useEffect } from "react";
@@ -1006,6 +1007,7 @@ const Enquirers = () => {
     {
       name: "Contact",
       selector: (row) => row.contact,
+      cell: (row) => <WhatsAppContact phone={row.contact} />,
       style: { minWidth: "150px" },
     },
     {
@@ -1178,6 +1180,7 @@ const Enquirers = () => {
               <option value="CSV">CSV File</option>
               <option value="Landing Page">Landing Page</option>
               <option value="AI Agent">AI Agent</option>
+              <option value="WhatsApp">WhatsApp</option>
             </select>
           </div>
 

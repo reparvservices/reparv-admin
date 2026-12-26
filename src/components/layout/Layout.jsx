@@ -43,7 +43,7 @@ const menuItems = [
     to: "/properties",
   },
 
-  // Leads: the enquiry lists. AI / Meta / Digital Broker / Whatsapp Chat are hidden for now.
+  // Leads: the enquiry lists. AI / Meta / Digital Broker are hidden for now.
   {
     label: "Leads",
     icon: <IoIosListBox size={21} />,
@@ -51,7 +51,7 @@ const menuItems = [
       { label: "Enquirers", to: "/enquirers" },
       { label: "Call Enquirers", to: "/call-enquirers" },
       { label: "Whatsapp Enquirers", to: "/whatsapp-enquirers" },
-      // { label: "Whatsapp Chat", to: "/whatsapp-chat" },
+      { label: "WhatsApp Inbox", to: "/whatsapp-chat" },
       // { label: "Digital Broker", to: "/digital-broker" },
       // { label: "Meta Leads", to: "/meta-leads" },
       // { label: "AI Leads", to: "/ai-leads" },

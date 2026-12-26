@@ -1,3 +1,4 @@
+import WhatsAppContact from "../components/WhatsAppContact";
 import React from "react";
 import { useState, useEffect } from "react";
 import { CiSearch } from "react-icons/ci";
@@ -171,6 +172,7 @@ const CallEnquirers = () => {
     {
       name: "Contact",
       selector: (row) => row.contact,
+      cell: (row) => <WhatsAppContact phone={row.contact} />,
       sortable: true,
       minWidth: "150px",
     },
